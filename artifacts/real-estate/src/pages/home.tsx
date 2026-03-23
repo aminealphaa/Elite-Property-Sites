@@ -66,9 +66,9 @@ export default function Home() {
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              { title: "Buy a Home", desc: "Find your perfect place with our extensive listing of premium properties.", img: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1073&q=80" },
-              { title: "Sell a Property", desc: "Get the best value for your property with our expert marketing strategies.", img: "https://images.unsplash.com/photo-1582407947304-fd86f1f24ce8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1296&q=80" },
-              { title: "Rentals", desc: "Discover beautiful rental homes and apartments in top neighborhoods.", img: "https://images.unsplash.com/photo-1502672260266-1c1de2d93688?ixlib=rb-4.0.3&auto=format&fit=crop&w=1080&q=80" }
+              { title: "Buy a Home", desc: "Find your perfect place with our extensive listing of premium properties.", img: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80" },
+              { title: "Sell a Property", desc: "Get the best value for your property with our expert marketing strategies.", img: "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800&q=80" },
+              { title: "Rentals", desc: "Discover beautiful rental homes and apartments in top neighborhoods.", img: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80" }
             ].map((service, i) => (
               <div key={i} className="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300 border border-border group">
                 <div className="h-64 overflow-hidden">
@@ -101,9 +101,9 @@ export default function Home() {
               {/* Unsplash diverse real estate agents in office */}
               <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl">
                 <img 
-                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1287&q=80" 
+                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=900&q=80" 
                   alt="Our Team" 
-                  className="w-full h-auto object-cover aspect-[4/3]"
+                  className="w-full object-cover object-top aspect-[4/3]"
                 />
               </div>
               <div className="absolute -bottom-6 -right-6 w-48 h-48 bg-primary/10 rounded-full blur-3xl z-0"></div>
