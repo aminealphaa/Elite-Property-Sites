@@ -91,7 +91,7 @@ export default function Services() {
               { step: "04", title: "Closing", desc: "Seamless paperwork and a successful transaction." }
             ].map((item, i) => (
               <div key={i} className="relative">
-                <div className="text-6xl font-bold text-primary/20 mb-4">{item.step}</div>
+                <div className="text-6xl font-bold text-primary mb-4">{item.step}</div>
                 <h3 className="text-xl font-bold text-white mb-2">{item.title}</h3>
                 <p className="text-gray-400">{item.desc}</p>
                 {i < 3 && (
