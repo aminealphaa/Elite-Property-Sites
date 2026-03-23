@@ -1,0 +1,11 @@
+packages:
+  "lucide-react": "Icons for the real estate services and UI elements"
+  "clsx": "Utility for conditionally joining classNames"
+  "tailwind-merge": "Utility for merging tailwind classes without style conflicts"
+
+images: []
+
+notes:
+  - This is a purely static frontend application with no backend dependencies.
+  - All data is hardcoded for presentation purposes.
+  - Form submissions are simulated using local state.
